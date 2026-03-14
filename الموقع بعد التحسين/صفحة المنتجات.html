@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>المنتجات المتوفرة</title>
+<style>
+body {
+    font-family: "Cairo", Tahoma, sans-serif;
+    background: linear-gradient(to right, #f8cdda, #f1a7f1);
+    margin: 0;
+    padding: 0;
+    line-height: 1.8;
+    color: #333;
+}
+
+/* شريط التنقل */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    background-color: white;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav a {
+    background-color: white;
+    border: 2px solid palevioletred;
+    border-radius: 8px;
+    padding: 8px 15px;
+    text-decoration: none;
+    color: palevioletred;
+    font-weight: bold;
+    transition: 0.3s;
+}
+nav a:hover {
+    background-color: palevioletred;
+    color: white;
+}
+
+/* المحتوى */
+.content {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+.content h1 {
+    text-align: center;
+    color: palevioletred;
+    margin-bottom: 30px;
+}
+
+/* بطاقات المنتجات */
+.product {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.product:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+.product img {
+    border-radius: 8px;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+.product p {
+    flex: 1;
+    text-align: justify;
+}
+
+/* الفوتر */
+footer {
+    background-color: #e0e0e0;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #555;
+}
+</style>
+</head>
+<body>
+
+<!-- شريط التنقل -->
+<nav>
+    <a href="صفحة المعلومات.html">المعلومات</a>
+    <a href="صفحة الحزم.html">الحزم</a>
+    <a href="صفحة المرافق.html">المرافق</a>
+    <a href="صفحة عيادة الموقع.html">العيادة</a>
+    <a href="صفحة صور الكلاب.html">صور الكلاب</a>
+    <a href="صفحة تمارين الكلاب.html">تمارين</a>
+    <a href="الصفحة الرئيسية.html">الرئيسية</a>
+    <a href="صفحة اتصل بنا.html">اتصل بنا</a>
+    <a href="صفحة الخدمات.html">الخدمات</a>
+</nav>
+
+<div class="content">
+    <h1>✨ المنتجات المتوفرة في فندقنا ✨</h1>
+
+    <div class="product">
+        <img src="d:\الصف الأول ثانوي\مادة تطوير مواقع\مهمة المواقع دان\صور\صورة السرير.webp" alt="سرير للكلاب">
+        <p><strong>أسرّة مريحة للكلاب:</strong> يقدم الفندق أسرّة مريحة وناعمة مصممة خصيصًا للكلاب لتوفير الراحة أثناء النوم، مما يساعد الكلب على الاسترخاء والشعور بالأمان.</p>
+    </div>
+
+    <div class="product">
+        <img src="d:\الصف الأول ثانوي\مادة تطوير مواقع\مهمة المواقع دان\صور\صورة ملابس الكلاب.jpg" alt="ملابس للكلاب">
+        <p><strong>ملابس للكلاب:</strong> يوفر الفندق ملابس خاصة للكلاب في الأجواء الباردة، وتكون مصممة بطريقة مريحة وآمنة للحفاظ على دفء الكلب وحمايته.</p>
+    </div>
+
+    <div class="product">
+        <img src="d:\الصف الأول ثانوي\مادة تطوير مواقع\مهمة المواقع دان\صور\صور منتجات العناية بالكلاب.jpg" alt="منتجات العناية">
+        <p><strong>منتجات العناية بالكلاب:</strong> مثل الشامبو الخاص بالكلاب، وفرش تنظيف الفرو، ومنتجات النظافة التي تساعد في الحفاظ على صحة ونظافة الكلب.</p>
+    </div>
+
+    <div class="product">
+        <img src="d:\الصف الأول ثانوي\مادة تطوير مواقع\مهمة المواقع دان\صور\صورة ادوات طعام.avif" alt="أوعية طعام">
+        <p><strong>أوعية طعام وماء:</strong> يوفر الفندق أوعية مخصصة لتقديم الطعام والماء للكلاب، مصنوعة من مواد آمنة وسهلة التنظيف لضمان صحة الكلب.</p>
+    </div>
+
+    <div class="product">
+        <img src="d:\الصف الأول ثانوي\مادة تطوير مواقع\مهمة المواقع دان\صور\صورة طعام الكلاب.webp" alt="طعام الكلاب">
+        <p><strong>طعام مخصص للكلاب:</strong> يقدم الفندق أنواعًا مختلفة من الطعام الصحي والمغذي المناسب لأعمار وأحجام الكلاب المختلفة.</p>
+    </div>
+
+    <div class="product">
+        <img src="d:\الصف الأول ثانوي\مادة تطوير مواقع\مهمة المواقع دان\صور\صور العاب الكلاب.jpg" alt="ألعاب للكلاب">
+        <p><strong>ألعاب للكلاب:</strong> يوفر الفندق ألعابًا مخصصة للكلاب تساعد على التسلية وتقليل التوتر، كما تحفز النشاط البدني والذهني للكلب أثناء إقامته.</p>
+    </div>
+</div>
+
+<footer>
+    جميع الحقوق محفوظة © 2026 - فندق الكلاب
+</footer>
+
+</body>
+</html>

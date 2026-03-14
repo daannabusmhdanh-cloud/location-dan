@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>الحزم المقدمة</title>
+
+<style>
+body {
+    font-family: "Cairo", Tahoma, sans-serif;
+    background: linear-gradient(to right, #f8cdda, #f1a7f1);
+    margin: 0;
+    text-align: right;
+    color: #333;
+}
+
+/* شريط التنقل */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    background-color: white;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav a {
+    background-color: white;
+    border: 2px solid palevioletred;
+    border-radius: 8px;
+    padding: 8px 15px;
+    text-decoration: none;
+    color: palevioletred;
+    font-weight: bold;
+    transition: 0.3s;
+}
+nav a:hover {
+    background-color: palevioletred;
+    color: white;
+}
+
+/* الحاوية */
+.container {
+    width: 85%;
+    margin: 40px auto;
+}
+
+/* العناوين */
+h1 {
+    color: #030303;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* البطاقات */
+.package {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.package:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+.package h2 {
+    color: palevioletred;
+    margin-bottom: 15px;
+}
+ul {
+    line-height: 1.9;
+    padding-right: 20px;
+}
+
+/* الفوتر */
+footer {
+    background-color: #e0e0e0;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #555;
+}
+</style>
+</head>
+
+<body>
+
+<!-- شريط التنقل -->
+<nav>
+    <a href="صفحة المنتجات.html">المنتجات</a>
+    <a href="صفحة الخدمات.html">الخدمات</a>
+    <a href="صفحة المعلومات.html">المعلومات</a>
+    <a href="صفحة عيادة الموقع.html">العيادة</a>
+    <a href="صفحة صور الكلاب.html">صور الكلاب</a>
+    <a href="صفحة تمارين الكلاب.html">تمارين</a>
+    <a href="الصفحة الرئيسية.html">الرئيسية</a>
+    <a href="صفحة اتصل بنا.html">اتصل بنا</a>
+    <a href="صفحة المرافق.html">المرافق</a>
+</nav>
+
+<div class="container">
+    <h1>✨ الحزم المقدمة ✨</h1>
+
+    <div class="package">
+        <h2>⭐ الحزمة المميزة</h2>
+        <ul>
+            <li>المشي أربع مرات يومياً للحفاظ على نشاط الحيوان.</li>
+            <li>أربع أنشطة متنوعة يومياً لتحفيز الطاقة.</li>
+            <li>مساحة عشب خاصة للراحة.</li>
+            <li>تحديثات وصور يومية للمالك.</li>
+            <li>مكافآت حسب الاتفاق.</li>
+        </ul>
+    </div>
+
+    <div class="package">
+        <h2>🥈 الحزمة الكلاسيكية</h2>
+        <ul>
+            <li>المشي ثلاث مرات يومياً.</li>
+            <li>حظيرة لعب داخلية.</li>
+            <li>منطقة استرخاء هادئة.</li>
+            <li>جلسة حلاقة وتنظيف.</li>
+        </ul>
+    </div>
+
+    <div class="package">
+        <h2>🥉 الحزمة اليومية</h2>
+        <ul>
+            <li>المشي مرتين يومياً.</li>
+            <li>منطقة لعب خارجية.</li>
+            <li>مسار رشاقة تدريبي.</li>
+            <li>حفرة رمل للعب.</li>
+        </ul>
+    </div>
+</div>
+
+<footer>
+    جميع الحقوق محفوظة © 2026 - فندق الكلاب
+</footer>
+
+</body>
+</html>

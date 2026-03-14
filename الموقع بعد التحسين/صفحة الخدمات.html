@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>الخدمات المقدمة</title>
+<style>
+body {
+    font-family: "Cairo", Tahoma, sans-serif;
+    background: linear-gradient(to right, #f8cdda, #f1a7f1);
+    margin: 0;
+    padding: 0;
+    line-height: 1.8;
+    color: #333;
+}
+
+/* الشعار */
+header {
+    text-align: center;
+    padding: 20px;
+}
+header img {
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* شريط التنقل */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    background-color: white;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav a {
+    background-color: white;
+    border: 2px solid palevioletred;
+    border-radius: 8px;
+    padding: 8px 15px;
+    text-decoration: none;
+    color: palevioletred;
+    font-weight: bold;
+    transition: 0.3s;
+}
+nav a:hover {
+    background-color: palevioletred;
+    color: white;
+}
+
+/* المحتوى */
+.content {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+.content h1 {
+    text-align: center;
+    color: palevioletred;
+    margin-bottom: 30px;
+}
+
+/* بطاقات الخدمات */
+.service {
+    background-color: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.service:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+.service h2 {
+    color: palevioletred;
+    margin-bottom: 10px;
+}
+.service p {
+    text-align: justify;
+}
+
+/* الفوتر */
+footer {
+    background-color: #e0e0e0;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #555;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <img src="d:\الصف الأول ثانوي\مادة تطوير مواقع\مهمة المواقع دان\صور\شعار.png" width="200" height="200" alt="شعار الفندق">
+</header>
+
+<nav>
+    <a href="صفحة المنتجات.html">المنتجات</a>
+    <a href="صفحة الحزم.html">الحزم</a>
+    <a href="صفحة المعلومات.html">المعلومات</a>
+    <a href="صفحة عيادة الموقع.html">العيادة</a>
+    <a href="صفحة صور الكلاب.html">صور الكلاب</a>
+    <a href="صفحة تمارين الكلاب.html">تمارين</a>
+    <a href="الصفحة الرئيسية.html">الرئيسية</a>
+    <a href="صفحة اتصل بنا.html">اتصل بنا</a>
+    <a href="صفحة المرافق.html">المرافق</a>
+</nav>
+
+<div class="content">
+    <h1>الخدمات التي يقدمها فندقنا</h1>
+
+    <div class="service">
+        <h2>🏠 الإقامة والرعاية اليومية</h2>
+        <p>توفير مكان مريح وآمن للكلاب أثناء سفر أصحابها، مع متابعة ورعاية طوال اليوم.</p>
+    </div>
+
+    <div class="service">
+        <h2>🍖 تقديم الطعام حسب النظام الغذائي</h2>
+        <p>تقديم وجبات مناسبة لكل كلب وفق عمره واحتياجاته الغذائية.</p>
+    </div>
+
+    <div class="service">
+        <h2>🎾 النزهات واللعب اليومي</h2>
+        <p>إخراج الكلاب للمشي واللعب للحفاظ على نشاطها وصحتها.</p>
+    </div>
+
+    <div class="service">
+        <h2>🛁 العناية والتنظيف</h2>
+        <p>خدمات مثل الاستحمام، تمشيط الفرو، وتنظيف الأظافر للحفاظ على نظافة الكلب.</p>
+    </div>
+
+    <div class="service">
+        <h2>🩺 المتابعة الصحية الأساسية</h2>
+        <p>مراقبة صحة الكلاب والتأكد من سلامتها وإبلاغ المالك في حال وجود أي مشكلة.</p>
+    </div>
+</div>
+
+<footer>
+    جميع الحقوق محفوظة © 2026 - فندق الكلاب
+</footer>
+
+</body>
+</html>

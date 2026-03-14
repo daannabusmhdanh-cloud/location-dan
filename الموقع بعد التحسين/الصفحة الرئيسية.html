@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>موقع فندق الكلاب</title>
+    <style>
+        body {
+            font-family: "Cairo", Tahoma, sans-serif;
+            background-color: rgb(235, 201, 235);
+            margin: 0;
+            padding: 0;
+            line-height: 1.8;
+            color: #333;
+            font-size: 16px; 
+        }
+        header {
+            background-color: palevioletred;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px;
+        }
+        nav a {
+            display: inline-block;
+            background-color: white;
+            border: 2px solid palevioletred;
+            border-radius: 8px;
+            padding: 10px 20px;
+            text-decoration: none;
+            color: palevioletred;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            background-color: palevioletred;
+            color: white;
+        }
+        .content {
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+            text-align: center;
+        }
+        .content img {
+            margin: 10px;
+            border-radius: 8px;
+        }
+        .content p {
+            text-align: justify;
+            font-size: 16px;
+        }
+        footer {
+            background-color: #e0e0e0;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+            font-size: 14px;
+            color: #555;
+        }
+        .accessibility {
+            text-align: center;
+            margin: 15px;
+        }
+        .accessibility button {
+            margin: 5px;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 6px;
+            background-color: palevioletred;
+            color: white;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .accessibility button:hover {
+            background-color: #d87093;
+        }
+    </style>
+</head>
+<body>
+    <script>
+        alert('موقع دان يرحب بكم');
+    </script>
+
+    <header>
+        <h1>مرحبًا بكم في موقع فندقنا</h1>
+    </header>
+
+    <div class="accessibility">
+        <button onclick="changeFontSize(2)">تكبير الخط</button>
+        <button onclick="changeFontSize(-2)">تصغير الخط</button>
+        <button onclick="resetFontSize()">إعادة للوضع الافتراضي</button>
+    </div>
+
+    <script>
+        let currentSize = 16; 
+        function changeFontSize(value) {
+            currentSize += value;
+            document.body.style.fontSize = currentSize + "px";
+        }
+        function resetFontSize() {
+            currentSize = 16;
+            document.body.style.fontSize = currentSize + "px";
+        }
+    </script>
+
+    <h2 style="text-align:center;">أزرار التنقل</h2>
+    <nav>
+        <a href="صفحة المنتجات.html">صفحة المنتجات</a>
+        <a href="صفحة الخدمات.html">صفحة الخدمات</a>
+        <a href="صفحة المعلومات.html">صفحة المعلومات</a>
+        <a href="صفحة عيادة الموقع.html">صفحة عيادة الموقع</a>
+        <a href="صفحة صور الكلاب.html">صفحة صور الكلاب</a>
+        <a href="صفحة تمارين الكلاب.html">صفحة تمارين الكلاب</a>
+        <a href="صفحة اتصل بنا.html">صفحة اتصل بنا</a>
+        <a href="صفحة الحزم.html">صفحة الحزم</a>
+        <a href="صفحة المرافق.html">صفحة المرافق</a>
+    </nav>
+
+    <div class="content">
+        <img src="d:\الصف الأول ثانوي\مادة تطوير مواقع\مهمة المواقع دان\صور\شعار.png" width="100" height="100" alt="شعار الفندق">
+        <img src="d:\الصف الأول ثانوي\مادة تطوير مواقع\مهمة المواقع دان\صور\صورة الكلب.jpg" width="100" height="100" alt="كلب">
+        <p>
+            وفر لكم موقع فندقنا منصة سهلة وسريعة للتعرّف على الفندق وخدماته المختلفة. من خلال الموقع يمكنكم استكشاف الغرف المتوفرة، الاطلاع على المرافق والخدمات التي نقدمها، والتعرّف على العروض المميزة التي نسعى دائمًا لتوفيرها لراحة ضيوفنا.
+            كما يتيح لكم الموقع حجز الغرف بكل سهولة، والاطلاع على تفاصيل الإقامة، والصور، والمعلومات التي تساعدكم على اختيار التجربة المناسبة لكم. هدفنا من هذا الموقع هو تسهيل عملية الحجز وتقديم كل ما يحتاجه الضيف في مكان واحد.
+        </p>
+    </div>
+
+    <footer>
+        جميع الحقوق محفوظة © 2026 - فندق الكلاب
+    </footer>
+</body>
+</html>
